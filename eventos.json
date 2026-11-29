@@ -1,12 +1,6 @@
 {
-  "total": 24,
+  "total": 23,
   "eventos": [
-    {
-      "fecha": "2026-11-29",
-      "nombre": "Moust Roll",
-      "imagen": "eventos/2026-11-29_REBEL_Moust Roll.jpg",
-      "participacion_rebel": true
-    },
     {
       "fecha": "2026-12-03",
       "nombre": "The Sadies",
