@@ -1,5 +1,5 @@
 {
-  "total": 23,
+  "total": 24,
   "eventos": [
     {
       "fecha": "2026-11-29",
@@ -41,6 +41,12 @@
       "fecha": "2026-12-19",
       "nombre": "The Hot Jivers",
       "imagen": "eventos/2026-12-19_The Hot Jivers.jpg",
+      "participacion_rebel": false
+    },
+    {
+      "fecha": "2026-12-20",
+      "nombre": "Merca'n'roll",
+      "imagen": "eventos/2026-12-20_Merca'n'roll.jpg",
       "participacion_rebel": false
     },
     {
