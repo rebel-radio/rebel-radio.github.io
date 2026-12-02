@@ -1,7 +1,7 @@
 {
   "version": 3,
   "zona_horaria": "Europe/Madrid",
-  "generado_en": "2026-11-27T17:25:15+01:00",
+  "generado_en": "2026-12-02T03:05:39+01:00",
   "continuidad": {
     "tipo": "musica",
     "nombre": "Música",
@@ -139,6 +139,15 @@
     },
     {
       "dia": "miercoles",
+      "hora": "03:07",
+      "duracion_minutos": 60,
+      "nombre": "Fifi Express",
+      "tipo": "repeticion",
+      "regla": "weekly",
+      "programa_id": "fifi-express"
+    },
+    {
+      "dia": "miercoles",
       "hora": "10:00",
       "duracion_minutos": 60,
       "nombre": "Skinny Jim",
@@ -190,6 +199,15 @@
       "tipo": "repeticion",
       "regla": "weekly",
       "programa_id": "el-anden"
+    },
+    {
+      "dia": "jueves",
+      "hora": "10:00",
+      "duracion_minutos": 60,
+      "nombre": "Fifi Express",
+      "tipo": "estreno",
+      "regla": "weekly",
+      "programa_id": "fifi-express"
     },
     {
       "dia": "jueves",
