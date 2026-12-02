@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-02T12:15:08",
+  "generado": "2026-12-02T12:30:12",
   "programas": [
     {
       "id": "el-anden",
@@ -144,7 +144,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/fifi-express-011226/",
           "imagen": "/portadas-programas/571508d4d877f6d353f7eec7d06a26cd.webp",
           "duracion": 964,
-          "reproducciones": 4,
+          "reproducciones": 5,
           "proveedor": "mixcloud"
         },
         {
@@ -273,7 +273,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/flucho-wop-301126/",
           "imagen": "/portadas-programas/00299a348fb5edb5e4e1a1f4f62c72f4.webp",
           "duracion": 2763,
-          "reproducciones": 7,
+          "reproducciones": 8,
           "proveedor": "mixcloud"
         },
         {
@@ -700,7 +700,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/esto-s%C3%AD-que-es-rocanrol-291026/",
           "imagen": "/portadas-programas/a2a4a741fec4e2a3d220d63b88da1049.webp",
           "duracion": 2835,
-          "reproducciones": 20,
+          "reproducciones": 21,
           "proveedor": "mixcloud"
         },
         {
