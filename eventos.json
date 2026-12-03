@@ -1,12 +1,6 @@
 {
-  "total": 28,
+  "total": 27,
   "eventos": [
-    {
-      "fecha": "2026-12-03",
-      "nombre": "The Sadies",
-      "imagen": "eventos/2026-12-03_The Sadies.jpg",
-      "participacion_rebel": false
-    },
     {
       "fecha": "2026-12-05",
       "nombre": "Anna Dukke",
