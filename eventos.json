@@ -1,5 +1,5 @@
 {
-  "total": 27,
+  "total": 28,
   "eventos": [
     {
       "fecha": "2026-12-03",
@@ -23,6 +23,12 @@
       "fecha": "2026-12-11",
       "nombre": "Sala Capitol",
       "imagen": "eventos/2026-12-11_ Sala Capitol.jpg",
+      "participacion_rebel": false
+    },
+    {
+      "fecha": "2026-12-11",
+      "nombre": "The Magnificats",
+      "imagen": "eventos/2026-12-11_The Magnificats.jpeg",
       "participacion_rebel": false
     },
     {
