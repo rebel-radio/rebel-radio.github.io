@@ -1,5 +1,5 @@
 {
-  "total": 23,
+  "total": 27,
   "eventos": [
     {
       "fecha": "2026-12-03",
@@ -20,9 +20,27 @@
       "participacion_rebel": false
     },
     {
+      "fecha": "2026-12-11",
+      "nombre": "Sala Capitol",
+      "imagen": "eventos/2026-12-11_ Sala Capitol.jpg",
+      "participacion_rebel": false
+    },
+    {
       "fecha": "2026-12-12",
       "nombre": "Presentación nuevo disco Jose Insaciable",
       "imagen": "eventos/2026-12-12_Presentación nuevo disco Jose Insaciable.jpg",
+      "participacion_rebel": false
+    },
+    {
+      "fecha": "2026-12-13",
+      "nombre": "The Gold Diggers",
+      "imagen": "eventos/2026-12-13_The Gold Diggers.jpg",
+      "participacion_rebel": false
+    },
+    {
+      "fecha": "2026-12-18",
+      "nombre": "The Sun Rockets",
+      "imagen": "eventos/2026-12-18_The Sun Rockets.jpg",
       "participacion_rebel": false
     },
     {
@@ -137,6 +155,12 @@
       "fecha": "2027-06-19",
       "nombre": "Azkena Rock Festival",
       "imagen": "eventos/2027-06-19_Azkena Rock Festival.jpg",
+      "participacion_rebel": false
+    },
+    {
+      "fecha": "2027-10-24",
+      "nombre": "Doo Wop Fever 9",
+      "imagen": "eventos/2027-10-24_Doo Wop Fever 9.jpg",
       "participacion_rebel": false
     }
   ]
