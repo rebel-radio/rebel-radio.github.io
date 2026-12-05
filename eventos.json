@@ -1,5 +1,5 @@
 {
-  "total": 27,
+  "total": 28,
   "eventos": [
     {
       "fecha": "2026-12-05",
@@ -47,6 +47,12 @@
       "fecha": "2026-12-19",
       "nombre": "Los Torontos",
       "imagen": "eventos/2026-12-19_Los Torontos.jpg",
+      "participacion_rebel": false
+    },
+    {
+      "fecha": "2026-12-19",
+      "nombre": "Navidad en Vinilo en Disconautas",
+      "imagen": "eventos/2026-12-19_Navidad en Vinilo en Disconautas.png",
       "participacion_rebel": false
     },
     {
