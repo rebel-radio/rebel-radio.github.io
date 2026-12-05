@@ -1,12 +1,6 @@
 {
-  "total": 28,
+  "total": 27,
   "eventos": [
-    {
-      "fecha": "2026-12-05",
-      "nombre": "Anna Dukke",
-      "imagen": "eventos/2026-12-05_Anna Dukke.jpg",
-      "participacion_rebel": false
-    },
     {
       "fecha": "2026-12-11",
       "nombre": "Big Ducktail´s Party Weekend",
