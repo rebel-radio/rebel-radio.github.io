@@ -286,6 +286,8 @@ h1{
     }
 }
 
+.evento-portada-ambito{color:#e0a052;font-size:.68rem;font-weight:700;letter-spacing:.045em;margin-bottom:5px;}
+
 .evento-portada-fecha{
     color:#999;
     font-size:.82rem;
@@ -1689,81 +1691,67 @@ function fechaEventoVisible(fecha){
     return `${dia}/${mes}/${anio}`;
 }
 
-fetch('eventos.json?rr=' + Date.now(), {cache:'no-store'})
-    .then(respuesta => {
-
-        if(!respuesta.ok){
-            throw new Error('No se puede cargar eventos.json');
+// RR-PORTADA-AGENDA-INTERNACIONAL: dos catálogos, un solo bloque.
+const fuentesAgenda = [
+    ['nacionales', 'eventos.json'],
+    ['internacionales', 'eventos-internacionales.json']
+];
+function hoyAgendaMadrid(){
+    const partes = new Intl.DateTimeFormat('en-CA', {timeZone:'Europe/Madrid', year:'numeric', month:'2-digit', day:'2-digit'}).formatToParts(new Date());
+    const p = Object.fromEntries(partes.map(x => [x.type,x.value]));
+    return `${p.year}-${p.month}-${p.day}`;
+}
+async function cargarAgendaPortada(){
+    const resultados = await Promise.allSettled(fuentesAgenda.map(async ([agenda, archivo]) => {
+        const respuesta = await fetch(archivo + '?rr=' + Date.now(), {cache:'no-store'});
+        if(!respuesta.ok) throw new Error('No se puede cargar ' + archivo);
+        const datos = await respuesta.json();
+        if(!Array.isArray(datos.eventos)) throw new Error('Catálogo no válido: ' + archivo);
+        return datos.eventos.map(e => ({...e, agenda}));
+    }));
+    const hoy = hoyAgendaMadrid();
+    const eventos = resultados.flatMap(r => r.status === 'fulfilled' ? r.value : []);
+    const validos = eventos.filter(e => typeof e.fecha === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(e.fecha) && e.fecha >= hoy && typeof e.nombre === 'string' && typeof e.imagen === 'string');
+    const fechaProxima = validos.map(e => e.fecha).sort()[0];
+    const delDia = validos.filter(e => e.fecha === fechaProxima).sort((a,b) => Number(!!b.participacion_rebel)-Number(!!a.participacion_rebel) || Number(a.agenda==='internacionales')-Number(b.agenda==='internacionales') || a.nombre.localeCompare(b.nombre,'es'));
+    eventoPortada.replaceChildren();
+    if(!delDia.length){
+        estadoEvento.style.display = 'block';
+        estadoEvento.textContent = resultados.some(r => r.status === 'rejected') ? 'No se han podido consultar todos los eventos.' : 'Ahora mismo no hay eventos publicados.';
+        return;
+    }
+    estadoEvento.style.display = 'none';
+    eventoPortada.style.display = 'grid';
+    eventoPortada.style.gap = '14px';
+    for(const evento of delDia){
+        const a = document.createElement('a');
+        a.className = 'evento-portada' + (evento.participacion_rebel ? ' rebel' : '');
+        a.href = evento.agenda === 'internacionales' ? '/eventos.html?agenda=internacionales' : '/eventos.html';
+        const img = document.createElement('img');
+        img.src = evento.imagen.split('/').map(encodeURIComponent).join('/');
+        img.alt = evento.nombre;
+        img.loading = 'lazy';
+        const info = document.createElement('div');
+        if(evento.participacion_rebel){
+            const sello = document.createElement('div');
+            sello.className = 'evento-portada-rebel';
+            sello.setAttribute('aria-label','Rebel Radio participa');
+            sello.innerHTML = '<span>REBEL RADIO</span><strong>PARTICIPA</strong>';
+            info.append(sello);
         }
-
-        return respuesta.json();
-    })
-
-    .then(datos => {
-
-        if(!datos.eventos || !datos.eventos.length){
-            estadoEvento.textContent =
-                'Ahora mismo no hay eventos publicados.';
-            return;
-        }
-
-        // Elegir por fecha, no por posición ni prioridad de participación.
-        const fechaProxima = datos.eventos
-            .map(e => e.fecha)
-            .filter(Boolean)
-            .sort()[0];
-        const eventosDelDia = datos.eventos.filter(
-            e => e.fecha === fechaProxima
-        );
-
-        estadoEvento.style.display = 'none';
-        eventoPortada.style.display = 'grid';
-        eventoPortada.style.gap = '14px';
-
-        eventoPortada.innerHTML = eventosDelDia.map(evento => {
-
-        const claseRebel = evento.participacion_rebel ? ' rebel' : '';
-        const distintivoRebel = evento.participacion_rebel
-            ? '<div class="evento-portada-rebel" aria-label="Rebel Radio participa"><span>REBEL RADIO</span><strong>PARTICIPA</strong></div>'
-            : '';
-
-        return `
-            <a class="evento-portada${claseRebel}" href="/eventos.html">
-
-                <img
-                    src="${evento.imagen}"
-                    alt="${evento.nombre}"
-                    loading="lazy"
-                >
-
-                <div>
-
-                    ${distintivoRebel}
-
-                    <div class="evento-portada-fecha">
-                        ${fechaEventoVisible(evento.fecha)}
-                    </div>
-
-                    <h3 class="evento-portada-nombre">
-                        ${evento.nombre}
-                    </h3>
-
-
-                </div>
-
-            </a>
-        `;
-        }).join('');
-    })
-
-    .catch(error => {
-
-        estadoEvento.textContent =
-            'No se ha podido cargar el próximo evento.';
-
-        console.error(error);
-    });
-
+        const ambito = document.createElement('div');
+        ambito.className = 'evento-portada-ambito';
+        ambito.textContent = evento.agenda === 'internacionales' ? 'INTERNACIONAL' : 'NACIONAL';
+        const fecha = document.createElement('div');
+        fecha.className = 'evento-portada-fecha';
+        fecha.textContent = fechaEventoVisible(evento.fecha);
+        const nombre = document.createElement('h3');
+        nombre.className = 'evento-portada-nombre';
+        nombre.textContent = evento.nombre;
+        info.append(ambito,fecha,nombre); a.append(img,info); eventoPortada.append(a);
+    }
+}
+cargarAgendaPortada();
 
 </script>
 

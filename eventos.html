@@ -518,9 +518,10 @@ header .navegacion a{
 const lista = document.getElementById('lista');
 const estado = document.getElementById('estado');
 const agendas = {nacionales: 'eventos.json', internacionales: 'eventos-internacionales.json'};
-let agendaActiva = 'nacionales';
+let agendaActiva = new URLSearchParams(location.search).get('agenda') === 'internacionales' ? 'internacionales' : 'nacionales';
 let solicitudEventos = 0;
 const botonesAgenda = document.querySelectorAll('.eventos-selector button');
+botonesAgenda.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.agenda === agendaActiva)));
 botonesAgenda.forEach(boton => boton.addEventListener('click', () => {
     if (agendaActiva === boton.dataset.agenda) return;
     agendaActiva = boton.dataset.agenda;

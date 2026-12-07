@@ -1,4 +1,11 @@
 {
-  "total": 0,
-  "eventos": []
+  "total": 1,
+  "eventos": [
+    {
+      "fecha": "2027-11-19",
+      "nombre": "Teddy Boy Tempest",
+      "imagen": "eventos-internacionales/2027-11-19_Teddy Boy Tempest.jpeg",
+      "participacion_rebel": false
+    }
+  ]
 }
