@@ -1,10 +1,16 @@
 {
-  "total": 2,
+  "total": 3,
   "eventos": [
     {
       "fecha": "2026-12-13",
       "nombre": "Johnny Red",
       "imagen": "eventos-internacionales/2026-12-13_Johnny Red.jpg",
+      "participacion_rebel": false
+    },
+    {
+      "fecha": "2027-09-16",
+      "nombre": "The Ted Stomp",
+      "imagen": "eventos-internacionales/2027-09-16_The Ted Stomp.jpg",
       "participacion_rebel": false
     },
     {
