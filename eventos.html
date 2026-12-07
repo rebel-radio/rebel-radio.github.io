@@ -449,6 +449,15 @@ header .navegacion a{
 
 /* REBEL-CABECERA-FIJA-FIN */
 
+
+/* RR-EVENTOS-INTERNACIONALES: selector local, sin cambios de navegación. */
+.eventos-selector{display:flex;gap:8px;margin:0 0 22px;max-width:520px;}
+.eventos-selector button{flex:1;min-width:0;padding:12px 8px;border:1px solid #444;border-radius:8px;background:#1b1b1b;color:#ddd;font:700 .88rem Arial,Helvetica,sans-serif;cursor:pointer;}
+.eventos-selector button[aria-pressed="true"]{color:#e0a052;border-color:#d08a2f;background:rgba(208,138,47,.12);}
+.eventos-selector button:hover{border-color:#e0a052;}
+.eventos-selector button:focus-visible{outline:2px solid #e0a052;outline-offset:3px;}
+@media(max-width:600px){.eventos-selector{width:100%;margin-bottom:18px;}.eventos-selector button{font-size:.77rem;min-height:44px;}}
+
 </style>
   <link rel="stylesheet" href="/rebel-ui.css?v=20261019-nav-fijo1" data-rebel-i18n-css="1">
 </head>
@@ -477,7 +486,12 @@ header .navegacion a{
         Rebel Radio también está donde suena la música.
     </p>
 
-    <div id="estado" class="estado">
+    <div class="eventos-selector" role="group" aria-label="Ámbito de los eventos">
+        <button type="button" data-agenda="nacionales" aria-pressed="true">NACIONALES</button>
+        <button type="button" data-agenda="internacionales" aria-pressed="false">INTERNACIONALES</button>
+    </div>
+
+    <div id="estado" class="estado" role="status" aria-live="polite">
         Cargando eventos...
     </div>
 
@@ -503,6 +517,19 @@ header .navegacion a{
 <script>
 const lista = document.getElementById('lista');
 const estado = document.getElementById('estado');
+const agendas = {nacionales: 'eventos.json', internacionales: 'eventos-internacionales.json'};
+let agendaActiva = 'nacionales';
+let solicitudEventos = 0;
+const botonesAgenda = document.querySelectorAll('.eventos-selector button');
+botonesAgenda.forEach(boton => boton.addEventListener('click', () => {
+    if (agendaActiva === boton.dataset.agenda) return;
+    agendaActiva = boton.dataset.agenda;
+    botonesAgenda.forEach(b => b.setAttribute('aria-pressed', String(b === boton)));
+    lista.innerHTML = '';
+    estado.style.display = 'block';
+    estado.textContent = 'Cargando eventos...';
+    cargarEventos();
+}));
 
 const visor = document.getElementById('visor');
 const imagenVisor = document.getElementById('imagenVisor');
@@ -549,17 +576,20 @@ function fechaVisible(fecha){
 
 function cargarEventos(){
 
-    fetch('eventos.json', { cache: 'no-store' })
+    const solicitud = ++solicitudEventos;
+    const agenda = agendaActiva;
+    fetch(agendas[agenda], { cache: 'no-store' })
         .then(respuesta => {
 
             if(!respuesta.ok){
-                throw new Error('No se puede cargar eventos.json');
+                throw new Error('No se puede cargar ' + agendas[agenda]);
             }
 
             return respuesta.json();
         })
 
         .then(datos => {
+            if (solicitud !== solicitudEventos || agenda !== agendaActiva) return;
 
             estado.style.display = 'none';
 
@@ -570,7 +600,7 @@ function cargarEventos(){
             if(!datos.eventos || !datos.eventos.length){
                 estado.style.display = 'block';
                 estado.textContent =
-                    'Ahora mismo no hay eventos publicados.';
+                    agenda === 'internacionales' ? 'Ahora mismo no hay eventos internacionales publicados.' : 'Ahora mismo no hay eventos publicados.';
                 return;
             }
 
@@ -590,8 +620,8 @@ function cargarEventos(){
                 articulo.innerHTML = `
                     <img
                         class="cartel"
-                        src="${evento.imagen}"
-                        alt="${evento.nombre}"
+                        src=""
+                        alt=""
                         loading="lazy"
                     >
 
@@ -604,13 +634,16 @@ function cargarEventos(){
                         </p>
 
                         <h2 class="nombre">
-                            ${evento.nombre}
+                            
                         </h2>
 
                     </div>
                 `;
 
                 const cartel = articulo.querySelector('.cartel');
+                cartel.src = evento.imagen.split('/').map(encodeURIComponent).join('/');
+                cartel.alt = evento.nombre;
+                articulo.querySelector('.nombre').textContent = evento.nombre;
 
                 cartel.dataset.eventoNombre = evento.nombre || '';
                 cartel.dataset.eventoFecha = evento.fecha || '';
@@ -653,6 +686,8 @@ function cargarEventos(){
         })
 
         .catch(error => {
+            if (solicitud !== solicitudEventos || agenda !== agendaActiva) return;
+            estado.style.display = 'block';
 
             estado.textContent =
                 'No se han podido cargar los eventos.';
