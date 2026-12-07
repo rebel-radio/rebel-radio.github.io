@@ -1712,8 +1712,12 @@ async function cargarAgendaPortada(){
     const hoy = hoyAgendaMadrid();
     const eventos = resultados.flatMap(r => r.status === 'fulfilled' ? r.value : []);
     const validos = eventos.filter(e => typeof e.fecha === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(e.fecha) && e.fecha >= hoy && typeof e.nombre === 'string' && typeof e.imagen === 'string');
-    const fechaProxima = validos.map(e => e.fecha).sort()[0];
-    const delDia = validos.filter(e => e.fecha === fechaProxima).sort((a,b) => Number(!!b.participacion_rebel)-Number(!!a.participacion_rebel) || Number(a.agenda==='internacionales')-Number(b.agenda==='internacionales') || a.nombre.localeCompare(b.nombre,'es'));
+    // RR-PORTADA-FECHAS-INDEPENDIENTES: cada agenda conserva su próxima fecha.
+    const delDia = fuentesAgenda.flatMap(([agenda]) => {
+        const propios = validos.filter(e => e.agenda === agenda);
+        const fechaProxima = propios.map(e => e.fecha).sort()[0];
+        return propios.filter(e => e.fecha === fechaProxima);
+    }).sort((a,b) => a.fecha.localeCompare(b.fecha) || Number(!!b.participacion_rebel)-Number(!!a.participacion_rebel) || Number(a.agenda==='internacionales')-Number(b.agenda==='internacionales') || a.nombre.localeCompare(b.nombre,'es'));
     eventoPortada.replaceChildren();
     if(!delDia.length){
         estadoEvento.style.display = 'block';
