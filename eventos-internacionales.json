@@ -1,6 +1,12 @@
 {
-  "total": 1,
+  "total": 2,
   "eventos": [
+    {
+      "fecha": "2026-12-13",
+      "nombre": "Johnny Red",
+      "imagen": "eventos-internacionales/2026-12-13_Johnny Red.jpg",
+      "participacion_rebel": false
+    },
     {
       "fecha": "2027-11-19",
       "nombre": "Teddy Boy Tempest",
