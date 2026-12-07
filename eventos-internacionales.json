@@ -1,10 +1,16 @@
 {
-  "total": 4,
+  "total": 5,
   "eventos": [
     {
       "fecha": "2026-12-13",
       "nombre": "Johnny Red",
       "imagen": "eventos-internacionales/2026-12-13_Johnny Red.jpg",
+      "participacion_rebel": false
+    },
+    {
+      "fecha": "2027-04-02",
+      "nombre": "Rocking Riot",
+      "imagen": "eventos-internacionales/2027-04-02_Rocking Riot.jpg",
       "participacion_rebel": false
     },
     {
