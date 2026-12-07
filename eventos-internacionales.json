@@ -1,10 +1,16 @@
 {
-  "total": 3,
+  "total": 4,
   "eventos": [
     {
       "fecha": "2026-12-13",
       "nombre": "Johnny Red",
       "imagen": "eventos-internacionales/2026-12-13_Johnny Red.jpg",
+      "participacion_rebel": false
+    },
+    {
+      "fecha": "2027-05-30",
+      "nombre": "Rock Roll Hoorn",
+      "imagen": "eventos-internacionales/2027-05-30_Rock Roll Hoorn.jpg",
       "participacion_rebel": false
     },
     {
