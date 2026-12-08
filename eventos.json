@@ -1,5 +1,5 @@
 {
-  "total": 27,
+  "total": 28,
   "eventos": [
     {
       "fecha": "2026-12-11",
@@ -137,6 +137,12 @@
       "fecha": "2027-05-14",
       "nombre": "Rock and roll tour",
       "imagen": "eventos/2027-05-14_Rock and roll tour.jpg",
+      "participacion_rebel": false
+    },
+    {
+      "fecha": "2027-06-07",
+      "nombre": "Screamin' Festival",
+      "imagen": "eventos/2027-06-07_Screamin' Festival.jpg",
       "participacion_rebel": false
     },
     {
