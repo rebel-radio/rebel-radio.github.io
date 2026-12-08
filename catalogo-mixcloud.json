@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-07T19:15:14",
+  "generado": "2026-12-08T05:15:14",
   "programas": [
     {
       "id": "fifi-express",
@@ -15,7 +15,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/fifi-express-071226/",
           "imagen": "/portadas-programas/a623b918768013096816db6d2ec7c32f.webp",
           "duracion": 952,
-          "reproducciones": 0,
+          "reproducciones": 4,
           "proveedor": "mixcloud"
         },
         {
@@ -144,7 +144,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/skinny-jim-041226/",
           "imagen": "/portadas-programas/97e0aa4593db1231d7e7d15c412ebab9.webp",
           "duracion": 3190,
-          "reproducciones": 12,
+          "reproducciones": 13,
           "proveedor": "mixcloud"
         },
         {
@@ -273,7 +273,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/esto-s%C3%AD-que-es-rocanrol-031226/",
           "imagen": "/portadas-programas/811789d166beeb71958d5659f12e417b.webp",
           "duracion": 2648,
-          "reproducciones": 7,
+          "reproducciones": 8,
           "proveedor": "mixcloud"
         },
         {
@@ -392,7 +392,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/dr-mambusenn-021226/",
           "imagen": "/portadas-programas/898d05577d741c31ee8df6623b9ac6ca.webp",
           "duracion": 3067,
-          "reproducciones": 18,
+          "reproducciones": 21,
           "proveedor": "mixcloud"
         },
         {
@@ -1073,7 +1073,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/rockhouse-280426/",
           "imagen": "/portadas-programas/d92d9a52c9ea0b84d6d88b82def2cf09.webp",
           "duracion": 4738,
-          "reproducciones": 34,
+          "reproducciones": 35,
           "proveedor": "mixcloud"
         },
         {
