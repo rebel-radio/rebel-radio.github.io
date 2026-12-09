@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-09T05:15:10",
+  "generado": "2026-12-09T19:00:49",
   "programas": [
     {
       "id": "el-anden",
@@ -16,7 +16,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/el-and%C3%A9n-con-jorge-pascual-081226/",
           "imagen": "/portadas-programas/8151057b73f3a4d159f5f48e0a5a8c25.webp",
           "duracion": 3234,
-          "reproducciones": 4,
+          "reproducciones": 13,
           "proveedor": "mixcloud"
         },
         {
@@ -26,7 +26,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/el-and%C3%A9n-con-jorge-pascual-011226/",
           "imagen": "/portadas-programas/5a8c8786222c9132e97009612eed174d.webp",
           "duracion": 3292,
-          "reproducciones": 31,
+          "reproducciones": 32,
           "proveedor": "mixcloud"
         },
         {
@@ -946,7 +946,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/el-and%C3%A9n-con-jorge-pascual-04072023/",
           "imagen": "/portadas-programas/4deb5cfaa2260f8fa88060aaf480fa60.webp",
           "duracion": 3014,
-          "reproducciones": 48,
+          "reproducciones": 49,
           "proveedor": "mixcloud"
         },
         {
@@ -956,7 +956,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/el-and%C3%A9n-con-jorge-pascual-20062023/",
           "imagen": "/portadas-programas/3484487b625d6e72405e706eb3c7fddf.webp",
           "duracion": 3066,
-          "reproducciones": 58,
+          "reproducciones": 59,
           "proveedor": "mixcloud"
         },
         {
@@ -1156,7 +1156,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/fifi-express-081226/",
           "imagen": "/portadas-programas/9f61471360b5c04e5118861addfb2278.webp",
           "duracion": 947,
-          "reproducciones": 0,
+          "reproducciones": 4,
           "proveedor": "mixcloud"
         },
         {
@@ -1166,7 +1166,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/fifi-express-071226/",
           "imagen": "/portadas-programas/a623b918768013096816db6d2ec7c32f.webp",
           "duracion": 952,
-          "reproducciones": 5,
+          "reproducciones": 8,
           "proveedor": "mixcloud"
         },
         {
@@ -1476,7 +1476,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/skinny-jim-041226/",
           "imagen": "/portadas-programas/97e0aa4593db1231d7e7d15c412ebab9.webp",
           "duracion": 3190,
-          "reproducciones": 16,
+          "reproducciones": 20,
           "proveedor": "mixcloud"
         },
         {
