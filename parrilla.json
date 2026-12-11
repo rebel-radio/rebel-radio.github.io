@@ -1,7 +1,7 @@
 {
   "version": 3,
   "zona_horaria": "Europe/Madrid",
-  "generado_en": "2026-12-02T03:26:40+01:00",
+  "generado_en": "2026-12-11T02:45:58+01:00",
   "continuidad": {
     "tipo": "musica",
     "nombre": "Música",
@@ -44,6 +44,18 @@
       "duracion_minutos": 60,
       "slot_kind": "premiere",
       "tipo": "estreno"
+    },
+    {
+      "id": "a0af019a92e0",
+      "programa_id": "skinny-jim",
+      "nombre": "Skinny Jim",
+      "fecha": "2026-12-11",
+      "accion": "replace",
+      "nota": "Repetición puntual",
+      "hora": "20:00",
+      "duracion_minutos": 60,
+      "slot_kind": "repeat",
+      "tipo": "repeticion"
     }
   ],
   "emisiones": [
