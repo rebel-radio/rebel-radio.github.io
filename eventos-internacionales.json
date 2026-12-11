@@ -1,5 +1,5 @@
 {
-  "total": 6,
+  "total": 7,
   "eventos": [
     {
       "fecha": "2026-12-13",
@@ -17,6 +17,12 @@
       "fecha": "2027-04-02",
       "nombre": "Rocking Riot",
       "imagen": "eventos-internacionales/2027-04-02_Rocking Riot.jpg",
+      "participacion_rebel": false
+    },
+    {
+      "fecha": "2027-05-08",
+      "nombre": "Rock around the Atomium",
+      "imagen": "eventos-internacionales/2027-05-08_Rock around the Atomium.jpg",
       "participacion_rebel": false
     },
     {
