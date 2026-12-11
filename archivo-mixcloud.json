@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-11T01:45:13",
+  "generado": "2026-12-11T02:00:13",
   "programas": [
     {
       "id": "mr-twister",
@@ -16,7 +16,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/mr-twister-radio-chou-101226/",
           "imagen": "/portadas-programas/3dda31923e18abd1da51c7703ecc0e2b.webp",
           "duracion": 3262,
-          "reproducciones": 0,
+          "reproducciones": 1,
           "proveedor": "mixcloud"
         },
         {
