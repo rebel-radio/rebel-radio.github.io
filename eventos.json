@@ -1,24 +1,6 @@
 {
-  "total": 28,
+  "total": 25,
   "eventos": [
-    {
-      "fecha": "2026-12-11",
-      "nombre": "Big Ducktail´s Party Weekend",
-      "imagen": "eventos/2026-12-11_Big Ducktail´s Party Weekend.jpg",
-      "participacion_rebel": false
-    },
-    {
-      "fecha": "2026-12-11",
-      "nombre": "Sala Capitol",
-      "imagen": "eventos/2026-12-11_ Sala Capitol.jpg",
-      "participacion_rebel": false
-    },
-    {
-      "fecha": "2026-12-11",
-      "nombre": "The Magnificats",
-      "imagen": "eventos/2026-12-11_The Magnificats.jpeg",
-      "participacion_rebel": false
-    },
     {
       "fecha": "2026-12-12",
       "nombre": "Presentación nuevo disco Jose Insaciable",
