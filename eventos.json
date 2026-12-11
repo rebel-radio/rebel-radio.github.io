@@ -39,14 +39,14 @@
     },
     {
       "fecha": "2026-12-19",
-      "nombre": "Los Torontos",
-      "imagen": "eventos/2026-12-19_Los Torontos.jpg",
-      "participacion_rebel": false
+      "nombre": "Navidad en Vinilo en Disconautas",
+      "imagen": "eventos/2026-12-19_REBEL_Navidad en Vinilo en Disconautas.png",
+      "participacion_rebel": true
     },
     {
       "fecha": "2026-12-19",
-      "nombre": "Navidad en Vinilo en Disconautas",
-      "imagen": "eventos/2026-12-19_Navidad en Vinilo en Disconautas.png",
+      "nombre": "Los Torontos",
+      "imagen": "eventos/2026-12-19_Los Torontos.jpg",
       "participacion_rebel": false
     },
     {
@@ -58,8 +58,8 @@
     {
       "fecha": "2026-12-20",
       "nombre": "Merca'n'roll",
-      "imagen": "eventos/2026-12-20_Merca'n'roll.jpg",
-      "participacion_rebel": false
+      "imagen": "eventos/2026-12-20_REBEL_Merca'n'roll.jpg",
+      "participacion_rebel": true
     },
     {
       "fecha": "2027-01-02",
