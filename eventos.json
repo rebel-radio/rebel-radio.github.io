@@ -1,5 +1,5 @@
 {
-  "total": 24,
+  "total": 25,
   "eventos": [
     {
       "fecha": "2026-12-13",
@@ -65,6 +65,12 @@
       "fecha": "2027-01-16",
       "nombre": "XVI Rockin´ Swarm",
       "imagen": "eventos/2027-01-16_XVI Rockin´ Swarm.jpeg",
+      "participacion_rebel": false
+    },
+    {
+      "fecha": "2027-01-23",
+      "nombre": "Anna Dukke",
+      "imagen": "eventos/2027-01-23_Anna Dukke.jpg",
       "participacion_rebel": false
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-12T05:15:15",
+  "generado": "2026-12-13T05:15:10",
   "programas": [
     {
       "id": "fifi-express",
@@ -15,7 +15,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/fifi-express-111226/",
           "imagen": "/portadas-programas/e15acaf8cf29d3c8caed1fff4dc22d0b.webp",
           "duracion": 1004,
-          "reproducciones": 2,
+          "reproducciones": 3,
           "proveedor": "mixcloud"
         },
         {
@@ -144,7 +144,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/mr-twister-radio-chou-101226/",
           "imagen": "/portadas-programas/3dda31923e18abd1da51c7703ecc0e2b.webp",
           "duracion": 3262,
-          "reproducciones": 8,
+          "reproducciones": 10,
           "proveedor": "mixcloud"
         },
         {
@@ -273,7 +273,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/esto-s%C3%AD-que-es-rocanrol-101226/",
           "imagen": "/portadas-programas/060af17b0a36f32f935a96c32f7e6815.webp",
           "duracion": 3041,
-          "reproducciones": 5,
+          "reproducciones": 8,
           "proveedor": "mixcloud"
         },
         {
@@ -303,7 +303,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/esto-s%C3%AD-que-es-rocanrol-191126/",
           "imagen": "/portadas-programas/2842b91fce29e31f15ced7978a57e86a.webp",
           "duracion": 3299,
-          "reproducciones": 23,
+          "reproducciones": 24,
           "proveedor": "mixcloud"
         },
         {
@@ -531,7 +531,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/el-and%C3%A9n-con-jorge-pascual-081226/",
           "imagen": "/portadas-programas/8151057b73f3a4d159f5f48e0a5a8c25.webp",
           "duracion": 3234,
-          "reproducciones": 21,
+          "reproducciones": 22,
           "proveedor": "mixcloud"
         },
         {
@@ -690,7 +690,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/skinny-jim-231026/",
           "imagen": "/portadas-programas/6a3e8ac315cf77da0018395a2479d857.webp",
           "duracion": 3079,
-          "reproducciones": 20,
+          "reproducciones": 21,
           "proveedor": "mixcloud"
         },
         {
