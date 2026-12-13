@@ -1,12 +1,6 @@
 {
-  "total": 25,
+  "total": 24,
   "eventos": [
-    {
-      "fecha": "2026-12-13",
-      "nombre": "The Gold Diggers",
-      "imagen": "eventos/2026-12-13_The Gold Diggers.jpg",
-      "participacion_rebel": false
-    },
     {
       "fecha": "2026-12-18",
       "nombre": "The Sun Rockets",

@@ -1,12 +1,6 @@
 {
-  "total": 7,
+  "total": 6,
   "eventos": [
-    {
-      "fecha": "2026-12-13",
-      "nombre": "Johnny Red",
-      "imagen": "eventos-internacionales/2026-12-13_Johnny Red.jpg",
-      "participacion_rebel": false
-    },
     {
       "fecha": "2027-03-04",
       "nombre": "Hemsby",
