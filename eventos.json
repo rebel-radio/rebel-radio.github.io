@@ -1,5 +1,5 @@
 {
-  "total": 38,
+  "total": 39,
   "eventos": [
     {
       "fecha": "2026-12-18",
@@ -59,6 +59,12 @@
       "fecha": "2026-12-26",
       "nombre": "Rockin´around the Christmas tree",
       "imagen": "eventos/2026-12-26_Rockin´around the Christmas tree.jpg",
+      "participacion_rebel": false
+    },
+    {
+      "fecha": "2026-12-26",
+      "nombre": "Thormentos",
+      "imagen": "eventos/2026-12-26_Thormentos.jpeg",
       "participacion_rebel": false
     },
     {
