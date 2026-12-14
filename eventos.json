@@ -1,5 +1,5 @@
 {
-  "total": 24,
+  "total": 26,
   "eventos": [
     {
       "fecha": "2026-12-18",
@@ -98,6 +98,12 @@
       "participacion_rebel": false
     },
     {
+      "fecha": "2027-04-10",
+      "nombre": "Rock´n´Roarin´VIII",
+      "imagen": "eventos/2027-04-10_Rock´n´Roarin´VIII.jpg",
+      "participacion_rebel": false
+    },
+    {
       "fecha": "2027-04-21",
       "nombre": "All Stars",
       "imagen": "eventos/2027-04-21_All Stars.jpg",
@@ -137,6 +143,12 @@
       "fecha": "2027-06-19",
       "nombre": "Azkena Rock Festival",
       "imagen": "eventos/2027-06-19_Azkena Rock Festival.jpg",
+      "participacion_rebel": false
+    },
+    {
+      "fecha": "2027-09-05",
+      "nombre": "High Rockabilly",
+      "imagen": "eventos/2027-09-05_High Rockabilly.jpg",
       "participacion_rebel": false
     },
     {
