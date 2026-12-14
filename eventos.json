@@ -1,5 +1,5 @@
 {
-  "total": 30,
+  "total": 32,
   "eventos": [
     {
       "fecha": "2026-12-18",
@@ -53,6 +53,18 @@
       "fecha": "2026-12-20",
       "nombre": "Los Errantes",
       "imagen": "eventos/2026-12-20_Los Errantes.jpg",
+      "participacion_rebel": false
+    },
+    {
+      "fecha": "2026-12-26",
+      "nombre": "Rockin´around the Christmas tree",
+      "imagen": "eventos/2026-12-26_Rockin´around the Christmas tree.jpg",
+      "participacion_rebel": false
+    },
+    {
+      "fecha": "2026-12-27",
+      "nombre": "The Velvet Candles",
+      "imagen": "eventos/2026-12-27_ The Velvet Candles.jpg",
       "participacion_rebel": false
     },
     {
