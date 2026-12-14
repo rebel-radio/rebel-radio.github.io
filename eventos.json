@@ -1,6 +1,12 @@
 {
-  "total": 26,
+  "total": 30,
   "eventos": [
+    {
+      "fecha": "2026-12-18",
+      "nombre": "Los Rebeldes",
+      "imagen": "eventos/2026-12-18_Los Rebeldes.jpg",
+      "participacion_rebel": false
+    },
     {
       "fecha": "2026-12-18",
       "nombre": "The Sun Rockets",
@@ -12,6 +18,18 @@
       "nombre": "Navidad en Vinilo en Disconautas",
       "imagen": "eventos/2026-12-19_REBEL_Navidad en Vinilo en Disconautas.png",
       "participacion_rebel": true
+    },
+    {
+      "fecha": "2026-12-19",
+      "nombre": "13th Christmas Especial",
+      "imagen": "eventos/2026-12-19_13th Christmas Especial.jpg",
+      "participacion_rebel": false
+    },
+    {
+      "fecha": "2026-12-19",
+      "nombre": "Doctor Velvet Revival",
+      "imagen": "eventos/2026-12-19_Doctor Velvet Revival.jpg",
+      "participacion_rebel": false
     },
     {
       "fecha": "2026-12-19",
@@ -30,6 +48,12 @@
       "nombre": "Merca'n'roll",
       "imagen": "eventos/2026-12-20_REBEL_Merca'n'roll.jpg",
       "participacion_rebel": true
+    },
+    {
+      "fecha": "2026-12-20",
+      "nombre": "Los Errantes",
+      "imagen": "eventos/2026-12-20_Los Errantes.jpg",
+      "participacion_rebel": false
     },
     {
       "fecha": "2027-01-02",
