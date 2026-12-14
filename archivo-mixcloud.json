@@ -1,14 +1,24 @@
 {
-  "generado": "2026-12-14T19:00:58",
+  "generado": "2026-12-14T19:15:15",
   "programas": [
     {
       "id": "fifi-express",
       "nombre": "Fifi Express",
       "proveedor": "mixcloud",
-      "ultima_emision": "2026-12-11",
+      "ultima_emision": "2026-12-14",
       "activo": true,
       "estado": "activo",
       "episodios": [
+        {
+          "fecha": "2026-12-14",
+          "titulo": "",
+          "nombre_mixcloud": "Fifi Express - 14/12/26",
+          "key": "/Rock_and_Roll_Rebel_Radio/fifi-express-141226/",
+          "imagen": "/portadas-programas/e7b074a614899f949cd0faf24d17d842.webp",
+          "duracion": 1017,
+          "reproducciones": 0,
+          "proveedor": "mixcloud"
+        },
         {
           "fecha": "2026-12-11",
           "titulo": "",
@@ -1166,7 +1176,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/dr-mambusenn-021226/",
           "imagen": "/portadas-programas/898d05577d741c31ee8df6623b9ac6ca.webp",
           "duracion": 3067,
-          "reproducciones": 21,
+          "reproducciones": 22,
           "proveedor": "mixcloud"
         },
         {
