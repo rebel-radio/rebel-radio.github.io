@@ -1,5 +1,5 @@
 {
-  "total": 39,
+  "total": 38,
   "eventos": [
     {
       "fecha": "2026-12-18",
@@ -161,12 +161,6 @@
       "fecha": "2027-04-10",
       "nombre": "Rock´n´roarin VIII",
       "imagen": "eventos/2027-04-10_Rock´n´roarin VIII.jpg",
-      "participacion_rebel": false
-    },
-    {
-      "fecha": "2027-04-10",
-      "nombre": "Rock´n´Roarin´VIII",
-      "imagen": "eventos/2027-04-10_Rock´n´Roarin´VIII.jpg",
       "participacion_rebel": false
     },
     {
