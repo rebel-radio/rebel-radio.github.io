@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-14T05:15:10",
+  "generado": "2026-12-14T19:00:58",
   "programas": [
     {
       "id": "fifi-express",
@@ -16,7 +16,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/fifi-express-111226/",
           "imagen": "/portadas-programas/e15acaf8cf29d3c8caed1fff4dc22d0b.webp",
           "duracion": 1004,
-          "reproducciones": 5,
+          "reproducciones": 8,
           "proveedor": "mixcloud"
         },
         {
@@ -26,7 +26,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/fifi-express-081226/",
           "imagen": "/portadas-programas/9f61471360b5c04e5118861addfb2278.webp",
           "duracion": 947,
-          "reproducciones": 7,
+          "reproducciones": 8,
           "proveedor": "mixcloud"
         },
         {
@@ -36,7 +36,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/fifi-express-071226/",
           "imagen": "/portadas-programas/a623b918768013096816db6d2ec7c32f.webp",
           "duracion": 952,
-          "reproducciones": 8,
+          "reproducciones": 9,
           "proveedor": "mixcloud"
         },
         {
@@ -76,7 +76,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/fifi-express-271126/",
           "imagen": "/portadas-programas/571508d4d877f6d353f7eec7d06a26cd.webp",
           "duracion": 983,
-          "reproducciones": 8,
+          "reproducciones": 9,
           "proveedor": "mixcloud"
         },
         {
@@ -346,7 +346,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/mr-twister-radio-chou-101226/",
           "imagen": "/portadas-programas/3dda31923e18abd1da51c7703ecc0e2b.webp",
           "duracion": 3262,
-          "reproducciones": 11,
+          "reproducciones": 12,
           "proveedor": "mixcloud"
         },
         {
@@ -1026,7 +1026,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/esto-s%C3%AD-que-es-rocanrol-101226/",
           "imagen": "/portadas-programas/060af17b0a36f32f935a96c32f7e6815.webp",
           "duracion": 3041,
-          "reproducciones": 9,
+          "reproducciones": 10,
           "proveedor": "mixcloud"
         },
         {
@@ -2716,7 +2716,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/el-and%C3%A9n-con-jorge-pascual-071123/",
           "imagen": "/portadas-programas/c3dd3e3a4452c62bd5e3a5ae85caf1f2.webp",
           "duracion": 3342,
-          "reproducciones": 27,
+          "reproducciones": 28,
           "proveedor": "mixcloud"
         },
         {
@@ -2966,7 +2966,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/jorge-pascual-15112022/",
           "imagen": "/portadas-programas/7d0d3467f60567c23889dc3c665416b3.webp",
           "duracion": 2488,
-          "reproducciones": 17,
+          "reproducciones": 18,
           "proveedor": "mixcloud"
         }
       ]
@@ -3066,7 +3066,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/skinny-jim-160126/",
           "imagen": "/portadas-programas/5521b145afd65ab02cc047f8831be0cd.webp",
           "duracion": 2934,
-          "reproducciones": 28,
+          "reproducciones": 29,
           "proveedor": "mixcloud"
         },
         {
@@ -3486,7 +3486,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/flucho-wop-301126/",
           "imagen": "/portadas-programas/00299a348fb5edb5e4e1a1f4f62c72f4.webp",
           "duracion": 2763,
-          "reproducciones": 14,
+          "reproducciones": 15,
           "proveedor": "mixcloud"
         },
         {
