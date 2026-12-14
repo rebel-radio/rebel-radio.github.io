@@ -1,5 +1,5 @@
 {
-  "total": 34,
+  "total": 38,
   "eventos": [
     {
       "fecha": "2026-12-18",
@@ -92,6 +92,12 @@
       "participacion_rebel": false
     },
     {
+      "fecha": "2027-01-15",
+      "nombre": "Tennessee",
+      "imagen": "eventos/2027-01-15_Tennessee.jpg",
+      "participacion_rebel": false
+    },
+    {
       "fecha": "2027-01-16",
       "nombre": "Fever y Howlin´",
       "imagen": "eventos/2027-01-16_Fever y Howlin´.jpg",
@@ -135,6 +141,12 @@
     },
     {
       "fecha": "2027-03-13",
+      "nombre": "Brioles",
+      "imagen": "eventos/2027-03-13_Brioles.jpg",
+      "participacion_rebel": false
+    },
+    {
+      "fecha": "2027-03-13",
       "nombre": "The Hot Jivers",
       "imagen": "eventos/2027-03-13_The Hot Jivers.jpg",
       "participacion_rebel": false
@@ -167,6 +179,18 @@
       "fecha": "2027-05-14",
       "nombre": "Rock and roll tour",
       "imagen": "eventos/2027-05-14_Rock and roll tour.jpg",
+      "participacion_rebel": false
+    },
+    {
+      "fecha": "2027-06-04",
+      "nombre": "Anthony Miles & The Wild Ones",
+      "imagen": "eventos/2027-06-04_Anthony Miles & The Wild Ones.jpg",
+      "participacion_rebel": false
+    },
+    {
+      "fecha": "2027-06-05",
+      "nombre": "Anthony Miles & The Wild Ones",
+      "imagen": "eventos/2027-06-05_Anthony Miles & The Wild Ones.jpg",
       "participacion_rebel": false
     },
     {
