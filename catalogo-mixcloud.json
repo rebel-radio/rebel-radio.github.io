@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-14T22:15:08",
+  "generado": "2026-12-15T05:15:09",
   "programas": [
     {
       "id": "flucho-wop",
@@ -15,7 +15,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/flucho-wop-141226/",
           "imagen": "/portadas-programas/15d300430253e0e398301d00a4d81ea0.webp",
           "duracion": 2716,
-          "reproducciones": 0,
+          "reproducciones": 2,
           "proveedor": "mixcloud"
         },
         {
@@ -144,7 +144,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/fifi-express-141226/",
           "imagen": "/portadas-programas/e7b074a614899f949cd0faf24d17d842.webp",
           "duracion": 1017,
-          "reproducciones": 1,
+          "reproducciones": 2,
           "proveedor": "mixcloud"
         },
         {
@@ -273,7 +273,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/mr-twister-radio-chou-101226/",
           "imagen": "/portadas-programas/3dda31923e18abd1da51c7703ecc0e2b.webp",
           "duracion": 3262,
-          "reproducciones": 13,
+          "reproducciones": 14,
           "proveedor": "mixcloud"
         },
         {
