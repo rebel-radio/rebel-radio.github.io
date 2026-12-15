@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-15T05:15:09",
+  "generado": "2026-12-15T19:00:50",
   "programas": [
     {
       "id": "flucho-wop",
@@ -15,7 +15,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/flucho-wop-141226/",
           "imagen": "/portadas-programas/15d300430253e0e398301d00a4d81ea0.webp",
           "duracion": 2716,
-          "reproducciones": 2,
+          "reproducciones": 5,
           "proveedor": "mixcloud"
         },
         {
@@ -144,7 +144,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/fifi-express-141226/",
           "imagen": "/portadas-programas/e7b074a614899f949cd0faf24d17d842.webp",
           "duracion": 1017,
-          "reproducciones": 2,
+          "reproducciones": 6,
           "proveedor": "mixcloud"
         },
         {
@@ -154,7 +154,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/fifi-express-111226/",
           "imagen": "/portadas-programas/e15acaf8cf29d3c8caed1fff4dc22d0b.webp",
           "duracion": 1004,
-          "reproducciones": 8,
+          "reproducciones": 10,
           "proveedor": "mixcloud"
         },
         {
@@ -273,7 +273,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/mr-twister-radio-chou-101226/",
           "imagen": "/portadas-programas/3dda31923e18abd1da51c7703ecc0e2b.webp",
           "duracion": 3262,
-          "reproducciones": 14,
+          "reproducciones": 15,
           "proveedor": "mixcloud"
         },
         {
@@ -690,7 +690,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/el-and%C3%A9n-con-jorge-pascual-171126/",
           "imagen": "/portadas-programas/6bd106796904749959c648822ede3cbd.webp",
           "duracion": 3289,
-          "reproducciones": 47,
+          "reproducciones": 48,
           "proveedor": "mixcloud"
         },
         {
