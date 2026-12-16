@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-15T22:15:15",
+  "generado": "2026-12-16T05:15:08",
   "programas": [
     {
       "id": "el-anden",
@@ -16,7 +16,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/el-and%C3%A9n-con-jorge-pascual-151226/",
           "imagen": "/portadas-programas/09188eb763c497b6019192e83a884e70.webp",
           "duracion": 3296,
-          "reproducciones": 0,
+          "reproducciones": 3,
           "proveedor": "mixcloud"
         },
         {
@@ -1516,7 +1516,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/flucho-wop-141226/",
           "imagen": "/portadas-programas/15d300430253e0e398301d00a4d81ea0.webp",
           "duracion": 2716,
-          "reproducciones": 5,
+          "reproducciones": 6,
           "proveedor": "mixcloud"
         },
         {
@@ -1676,7 +1676,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/flucho-wop-221225/",
           "imagen": "/portadas-programas/3a44393454b89b3f2c48a35817f36cab.webp",
           "duracion": 2828,
-          "reproducciones": 29,
+          "reproducciones": 30,
           "proveedor": "mixcloud"
         },
         {
@@ -4843,7 +4843,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/rockhouse-12-051225/",
           "imagen": "/portadas-programas/493874350d80f90ac0e4b64f95a9fe7f.webp",
           "duracion": 3105,
-          "reproducciones": 29,
+          "reproducciones": 30,
           "proveedor": "mixcloud"
         },
         {
