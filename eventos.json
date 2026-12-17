@@ -1,12 +1,6 @@
 {
-  "total": 39,
+  "total": 38,
   "eventos": [
-    {
-      "fecha": "2026-12-17",
-      "nombre": "Los Faraones",
-      "imagen": "eventos/2026-12-17_Los Faraones.jpeg",
-      "participacion_rebel": false
-    },
     {
       "fecha": "2026-12-18",
       "nombre": "Los Rebeldes",
