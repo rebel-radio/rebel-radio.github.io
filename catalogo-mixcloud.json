@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-18T05:15:06",
+  "generado": "2026-12-18T19:00:53",
   "programas": [
     {
       "id": "ahora-elvis",
@@ -180,7 +180,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/esto-s%C3%AD-que-es-rocanrol-171226/",
           "imagen": "/portadas-programas/1724e40fd0d140303ed057eb18b36d16.webp",
           "duracion": 2866,
-          "reproducciones": 0,
+          "reproducciones": 2,
           "proveedor": "mixcloud"
         },
         {
@@ -220,7 +220,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/esto-s%C3%AD-que-es-rocanrol-191126/",
           "imagen": "/portadas-programas/2842b91fce29e31f15ced7978a57e86a.webp",
           "duracion": 3299,
-          "reproducciones": 24,
+          "reproducciones": 25,
           "proveedor": "mixcloud"
         },
         {
@@ -309,7 +309,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/fifi-express-171226/",
           "imagen": "/portadas-programas/8b5a029d6163828d0d77450f83cfa2cf.webp",
           "duracion": 957,
-          "reproducciones": 2,
+          "reproducciones": 3,
           "proveedor": "mixcloud"
         },
         {
@@ -567,7 +567,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/el-and%C3%A9n-con-jorge-pascual-151226/",
           "imagen": "/portadas-programas/09188eb763c497b6019192e83a884e70.webp",
           "duracion": 3296,
-          "reproducciones": 27,
+          "reproducciones": 32,
           "proveedor": "mixcloud"
         },
         {
@@ -577,7 +577,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/el-and%C3%A9n-con-jorge-pascual-081226/",
           "imagen": "/portadas-programas/8151057b73f3a4d159f5f48e0a5a8c25.webp",
           "duracion": 3234,
-          "reproducciones": 29,
+          "reproducciones": 30,
           "proveedor": "mixcloud"
         },
         {
