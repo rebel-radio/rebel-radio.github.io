@@ -1,18 +1,6 @@
 {
-  "total": 38,
+  "total": 36,
   "eventos": [
-    {
-      "fecha": "2026-12-18",
-      "nombre": "Los Rebeldes",
-      "imagen": "eventos/2026-12-18_Los Rebeldes.jpg",
-      "participacion_rebel": false
-    },
-    {
-      "fecha": "2026-12-18",
-      "nombre": "The Sun Rockets",
-      "imagen": "eventos/2026-12-18_The Sun Rockets.jpg",
-      "participacion_rebel": false
-    },
     {
       "fecha": "2026-12-19",
       "nombre": "Navidad en Vinilo en Disconautas",
