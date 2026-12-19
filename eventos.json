@@ -1,36 +1,6 @@
 {
-  "total": 38,
+  "total": 33,
   "eventos": [
-    {
-      "fecha": "2026-12-19",
-      "nombre": "Navidad en Vinilo en Disconautas",
-      "imagen": "eventos/2026-12-19_REBEL_Navidad en Vinilo en Disconautas.png",
-      "participacion_rebel": true
-    },
-    {
-      "fecha": "2026-12-19",
-      "nombre": "13th Christmas Especial",
-      "imagen": "eventos/2026-12-19_13th Christmas Especial.jpg",
-      "participacion_rebel": false
-    },
-    {
-      "fecha": "2026-12-19",
-      "nombre": "Doctor Velvet Revival",
-      "imagen": "eventos/2026-12-19_Doctor Velvet Revival.jpg",
-      "participacion_rebel": false
-    },
-    {
-      "fecha": "2026-12-19",
-      "nombre": "Los Torontos",
-      "imagen": "eventos/2026-12-19_Los Torontos.jpg",
-      "participacion_rebel": false
-    },
-    {
-      "fecha": "2026-12-19",
-      "nombre": "The Hot Jivers",
-      "imagen": "eventos/2026-12-19_The Hot Jivers.jpg",
-      "participacion_rebel": false
-    },
     {
       "fecha": "2026-12-20",
       "nombre": "Merca'n'roll",
