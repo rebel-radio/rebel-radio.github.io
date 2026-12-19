@@ -1,5 +1,5 @@
 {
-  "total": 37,
+  "total": 38,
   "eventos": [
     {
       "fecha": "2026-12-19",
@@ -41,6 +41,12 @@
       "fecha": "2026-12-20",
       "nombre": "Los Errantes",
       "imagen": "eventos/2026-12-20_Los Errantes.jpg",
+      "participacion_rebel": false
+    },
+    {
+      "fecha": "2026-12-26",
+      "nombre": "Olaf y los Bidones",
+      "imagen": "eventos/2026-12-26_Olaf y los Bidones.jpeg",
       "participacion_rebel": false
     },
     {
