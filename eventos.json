@@ -1,18 +1,6 @@
 {
-  "total": 33,
+  "total": 31,
   "eventos": [
-    {
-      "fecha": "2026-12-20",
-      "nombre": "Merca'n'roll",
-      "imagen": "eventos/2026-12-20_REBEL_Merca'n'roll.jpg",
-      "participacion_rebel": true
-    },
-    {
-      "fecha": "2026-12-20",
-      "nombre": "Los Errantes",
-      "imagen": "eventos/2026-12-20_Los Errantes.jpg",
-      "participacion_rebel": false
-    },
     {
       "fecha": "2026-12-26",
       "nombre": "Olaf y los Bidones",
