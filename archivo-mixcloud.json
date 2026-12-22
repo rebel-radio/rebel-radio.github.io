@@ -1,14 +1,24 @@
 {
-  "generado": "2026-12-22T19:00:53",
+  "generado": "2026-12-22T19:15:14",
   "programas": [
     {
       "id": "fifi-express",
       "nombre": "Fifi Express",
       "proveedor": "mixcloud",
-      "ultima_emision": "2026-12-21",
+      "ultima_emision": "2026-12-22",
       "activo": true,
       "estado": "activo",
       "episodios": [
+        {
+          "fecha": "2026-12-22",
+          "titulo": "",
+          "nombre_mixcloud": "Fifi Express - 22/12/26",
+          "key": "/Rock_and_Roll_Rebel_Radio/fifi-express-221226/",
+          "imagen": "/portadas-programas/b74aad67060b5e0ba7ece62b014ff4f6.webp",
+          "duracion": 970,
+          "reproducciones": 0,
+          "proveedor": "mixcloud"
+        },
         {
           "fecha": "2026-12-21",
           "titulo": "",
