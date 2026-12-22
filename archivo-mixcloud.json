@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-22T05:15:13",
+  "generado": "2026-12-22T19:00:53",
   "programas": [
     {
       "id": "fifi-express",
@@ -16,7 +16,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/fifi-express-211226/",
           "imagen": "/portadas-programas/377b5ee730c32def67cfb727a1a6a367.webp",
           "duracion": 980,
-          "reproducciones": 2,
+          "reproducciones": 5,
           "proveedor": "mixcloud"
         },
         {
@@ -406,7 +406,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/skinny-jim-181226/",
           "imagen": "/portadas-programas/c5d6964afb1ca2c9063f1b9d7efac32f.webp",
           "duracion": 3229,
-          "reproducciones": 29,
+          "reproducciones": 31,
           "proveedor": "mixcloud"
         },
         {
@@ -3086,7 +3086,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/el-anden-con-jorge-pascual-50324/",
           "imagen": "/portadas-programas/7b90a3a430aa5b5cf95e35edd976518b.webp",
           "duracion": 3298,
-          "reproducciones": 28,
+          "reproducciones": 29,
           "proveedor": "mixcloud"
         },
         {
@@ -3096,7 +3096,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/el-and%C3%A9n-con-jorge-pascual-270224/",
           "imagen": "/portadas-programas/14f41f2288ed778373f07d14434142ee.webp",
           "duracion": 3297,
-          "reproducciones": 21,
+          "reproducciones": 22,
           "proveedor": "mixcloud"
         },
         {
@@ -3476,7 +3476,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/flucho-wop-191026/",
           "imagen": "/portadas-programas/1c00bcf53eaee909aacbf6b8d4ab6b6f.webp",
           "duracion": 2675,
-          "reproducciones": 12,
+          "reproducciones": 13,
           "proveedor": "mixcloud"
         },
         {
@@ -4226,7 +4226,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/mr-twister-radio-chou-101226/",
           "imagen": "/portadas-programas/3dda31923e18abd1da51c7703ecc0e2b.webp",
           "duracion": 3262,
-          "reproducciones": 15,
+          "reproducciones": 16,
           "proveedor": "mixcloud"
         },
         {
