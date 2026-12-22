@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-21T19:15:11",
+  "generado": "2026-12-22T05:15:13",
   "programas": [
     {
       "id": "fifi-express",
@@ -16,7 +16,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/fifi-express-211226/",
           "imagen": "/portadas-programas/377b5ee730c32def67cfb727a1a6a367.webp",
           "duracion": 980,
-          "reproducciones": 0,
+          "reproducciones": 2,
           "proveedor": "mixcloud"
         },
         {
@@ -406,7 +406,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/skinny-jim-181226/",
           "imagen": "/portadas-programas/c5d6964afb1ca2c9063f1b9d7efac32f.webp",
           "duracion": 3229,
-          "reproducciones": 28,
+          "reproducciones": 29,
           "proveedor": "mixcloud"
         },
         {
@@ -4906,7 +4906,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/rockhouse-280426/",
           "imagen": "/portadas-programas/d92d9a52c9ea0b84d6d88b82def2cf09.webp",
           "duracion": 4738,
-          "reproducciones": 35,
+          "reproducciones": 36,
           "proveedor": "mixcloud"
         },
         {
@@ -5006,7 +5006,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/cars-a-billy-140325/",
           "imagen": "/portadas-programas/9796a856cd0c62e91c434e5fb6eeced2.webp",
           "duracion": 2747,
-          "reproducciones": 32,
+          "reproducciones": 33,
           "proveedor": "mixcloud"
         },
         {
