@@ -1,5 +1,5 @@
 {
-  "total": 7,
+  "total": 8,
   "eventos": [
     {
       "fecha": "2027-03-04",
@@ -29,6 +29,12 @@
       "fecha": "2027-05-30",
       "nombre": "Rock Roll Hoorn",
       "imagen": "eventos-internacionales/2027-05-30_Rock Roll Hoorn.jpg",
+      "participacion_rebel": false
+    },
+    {
+      "fecha": "2027-07-17",
+      "nombre": "Rock'n'roll Meeting Eindhoven",
+      "imagen": "eventos-internacionales/2027-07-17_Rock'n'roll Meeting Eindhoven.jpg",
       "participacion_rebel": false
     },
     {
