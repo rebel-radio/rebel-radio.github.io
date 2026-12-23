@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-23T19:15:09",
+  "generado": "2026-12-23T21:00:55",
   "programas": [
     {
       "id": "fifi-express",
@@ -16,7 +16,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/fifi-express-231226/",
           "imagen": "/portadas-programas/65b9538c46f3d88eb96ccfc25a3254c6.webp",
           "duracion": 983,
-          "reproducciones": 0,
+          "reproducciones": 1,
           "proveedor": "mixcloud"
         },
         {
@@ -426,7 +426,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/el-and%C3%A9n-con-jorge-pascual-221226/",
           "imagen": "/portadas-programas/8ea5204247897750e8a3b8b4673583e3.webp",
           "duracion": 3295,
-          "reproducciones": 13,
+          "reproducciones": 15,
           "proveedor": "mixcloud"
         },
         {
