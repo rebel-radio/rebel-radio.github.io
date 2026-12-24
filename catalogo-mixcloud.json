@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-23T21:15:08",
+  "generado": "2026-12-24T05:15:07",
   "programas": [
     {
       "id": "dr-mambusenn",
@@ -15,7 +15,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/dr-mambusenn-231226/",
           "imagen": "/portadas-programas/b2d4cc1c002caff36a4d2db0e831d7df.webp",
           "duracion": 2541,
-          "reproducciones": 0,
+          "reproducciones": 2,
           "proveedor": "mixcloud"
         },
         {
@@ -273,7 +273,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/el-and%C3%A9n-con-jorge-pascual-221226/",
           "imagen": "/portadas-programas/8ea5204247897750e8a3b8b4673583e3.webp",
           "duracion": 3295,
-          "reproducciones": 15,
+          "reproducciones": 16,
           "proveedor": "mixcloud"
         },
         {
@@ -696,7 +696,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/esto-s%C3%AD-que-es-rocanrol-171226/",
           "imagen": "/portadas-programas/1724e40fd0d140303ed057eb18b36d16.webp",
           "duracion": 2866,
-          "reproducciones": 14,
+          "reproducciones": 15,
           "proveedor": "mixcloud"
         },
         {
