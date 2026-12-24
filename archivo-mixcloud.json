@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-24T05:15:07",
+  "generado": "2026-12-24T19:00:53",
   "programas": [
     {
       "id": "dr-mambusenn",
@@ -16,7 +16,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/dr-mambusenn-231226/",
           "imagen": "/portadas-programas/b2d4cc1c002caff36a4d2db0e831d7df.webp",
           "duracion": 2541,
-          "reproducciones": 2,
+          "reproducciones": 6,
           "proveedor": "mixcloud"
         },
         {
@@ -726,7 +726,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/fifi-express-231226/",
           "imagen": "/portadas-programas/65b9538c46f3d88eb96ccfc25a3254c6.webp",
           "duracion": 983,
-          "reproducciones": 1,
+          "reproducciones": 2,
           "proveedor": "mixcloud"
         },
         {
@@ -1136,7 +1136,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/el-and%C3%A9n-con-jorge-pascual-221226/",
           "imagen": "/portadas-programas/8ea5204247897750e8a3b8b4673583e3.webp",
           "duracion": 3295,
-          "reproducciones": 16,
+          "reproducciones": 21,
           "proveedor": "mixcloud"
         },
         {
@@ -1146,7 +1146,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/el-and%C3%A9n-con-jorge-pascual-151226/",
           "imagen": "/portadas-programas/09188eb763c497b6019192e83a884e70.webp",
           "duracion": 3296,
-          "reproducciones": 39,
+          "reproducciones": 41,
           "proveedor": "mixcloud"
         },
         {
@@ -1926,7 +1926,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/el-and%C3%A9n-con-jorge-pascual-190324/",
           "imagen": "/portadas-programas/0c26611919eddd5803d0e109e2e2eba1.webp",
           "duracion": 3298,
-          "reproducciones": 44,
+          "reproducciones": 45,
           "proveedor": "mixcloud"
         },
         {
