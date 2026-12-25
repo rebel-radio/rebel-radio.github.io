@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-25T05:15:08",
+  "generado": "2026-12-25T19:00:48",
   "programas": [
     {
       "id": "mr-twister",
@@ -15,7 +15,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/mr-twister-radio-chou-241226/",
           "imagen": "/portadas-programas/41e30d7e1708436d6721600147eae999.webp",
           "duracion": 3296,
-          "reproducciones": 2,
+          "reproducciones": 7,
           "proveedor": "mixcloud"
         },
         {
@@ -144,7 +144,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/esto-s%C3%AD-que-es-rocanrol-241226/",
           "imagen": "/portadas-programas/c92f4574647685e0780af7c2beb584d7.webp",
           "duracion": 2698,
-          "reproducciones": 2,
+          "reproducciones": 3,
           "proveedor": "mixcloud"
         },
         {
@@ -531,7 +531,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/el-and%C3%A9n-con-jorge-pascual-221226/",
           "imagen": "/portadas-programas/8ea5204247897750e8a3b8b4673583e3.webp",
           "duracion": 3295,
-          "reproducciones": 21,
+          "reproducciones": 22,
           "proveedor": "mixcloud"
         },
         {
