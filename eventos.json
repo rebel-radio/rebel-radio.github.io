@@ -1,5 +1,5 @@
 {
-  "total": 31,
+  "total": 32,
   "eventos": [
     {
       "fecha": "2026-12-26",
@@ -143,6 +143,12 @@
       "fecha": "2027-06-04",
       "nombre": "Anthony Miles & The Wild Ones",
       "imagen": "eventos/2027-06-04_Anthony Miles & The Wild Ones.jpg",
+      "participacion_rebel": false
+    },
+    {
+      "fecha": "2027-06-04",
+      "nombre": "Rockin' Rasmia",
+      "imagen": "eventos/2027-06-04_Rockin' Rasmia.jpeg",
       "participacion_rebel": false
     },
     {
