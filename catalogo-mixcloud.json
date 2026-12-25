@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-24T22:15:08",
+  "generado": "2026-12-25T05:15:08",
   "programas": [
     {
       "id": "mr-twister",
@@ -15,7 +15,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/mr-twister-radio-chou-241226/",
           "imagen": "/portadas-programas/41e30d7e1708436d6721600147eae999.webp",
           "duracion": 3296,
-          "reproducciones": 0,
+          "reproducciones": 2,
           "proveedor": "mixcloud"
         },
         {
@@ -25,7 +25,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/mr-twister-radio-chou-101226/",
           "imagen": "/portadas-programas/3dda31923e18abd1da51c7703ecc0e2b.webp",
           "duracion": 3262,
-          "reproducciones": 16,
+          "reproducciones": 17,
           "proveedor": "mixcloud"
         },
         {
@@ -35,7 +35,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/mr-twister-radio-chou-261126/",
           "imagen": "/portadas-programas/16f929625aa0f9049c45bbb2ae4e779f.webp",
           "duracion": 3241,
-          "reproducciones": 25,
+          "reproducciones": 26,
           "proveedor": "mixcloud"
         },
         {
@@ -144,7 +144,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/esto-s%C3%AD-que-es-rocanrol-241226/",
           "imagen": "/portadas-programas/c92f4574647685e0780af7c2beb584d7.webp",
           "duracion": 2698,
-          "reproducciones": 0,
+          "reproducciones": 2,
           "proveedor": "mixcloud"
         },
         {
@@ -273,7 +273,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/fifi-express-241226/",
           "imagen": "/portadas-programas/3a49e92ff3e4159c7ab63652a9f95ef4.webp",
           "duracion": 1013,
-          "reproducciones": 0,
+          "reproducciones": 1,
           "proveedor": "mixcloud"
         },
         {
