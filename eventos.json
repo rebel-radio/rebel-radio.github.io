@@ -1,5 +1,5 @@
 {
-  "total": 33,
+  "total": 35,
   "eventos": [
     {
       "fecha": "2026-12-26",
@@ -50,6 +50,12 @@
       "participacion_rebel": false
     },
     {
+      "fecha": "2027-01-09",
+      "nombre": "Howling Ramblers",
+      "imagen": "eventos/2027-01-09_Howling Ramblers.jpg",
+      "participacion_rebel": false
+    },
+    {
       "fecha": "2027-01-15",
       "nombre": "Tennessee",
       "imagen": "eventos/2027-01-15_Tennessee.jpg",
@@ -83,6 +89,12 @@
       "fecha": "2027-01-30",
       "nombre": "Iruñabilly",
       "imagen": "eventos/2027-01-30_Iruñabilly.jpg",
+      "participacion_rebel": false
+    },
+    {
+      "fecha": "2027-01-30",
+      "nombre": "Runaway Lovers y Los Coringas",
+      "imagen": "eventos/2027-01-30_Runaway Lovers y Los Coringas.jpg",
       "participacion_rebel": false
     },
     {
