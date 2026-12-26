@@ -1,5 +1,5 @@
 {
-  "total": 32,
+  "total": 33,
   "eventos": [
     {
       "fecha": "2026-12-26",
@@ -77,6 +77,12 @@
       "fecha": "2027-01-23",
       "nombre": "Anna Dukke",
       "imagen": "eventos/2027-01-23_Anna Dukke.jpg",
+      "participacion_rebel": false
+    },
+    {
+      "fecha": "2027-01-30",
+      "nombre": "Iruñabilly",
+      "imagen": "eventos/2027-01-30_Iruñabilly.jpg",
       "participacion_rebel": false
     },
     {
