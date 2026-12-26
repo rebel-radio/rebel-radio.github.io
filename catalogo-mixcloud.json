@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-25T19:15:09",
+  "generado": "2026-12-26T05:15:07",
   "programas": [
     {
       "id": "fifi-express",
@@ -15,7 +15,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/fifi-express-251226/",
           "imagen": "/portadas-programas/0d5cd465d24d7793037a2d8f88ec3f3b.webp",
           "duracion": 1017,
-          "reproducciones": 0,
+          "reproducciones": 1,
           "proveedor": "mixcloud"
         },
         {
