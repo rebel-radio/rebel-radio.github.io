@@ -1,12 +1,6 @@
 {
-  "total": 32,
+  "total": 31,
   "eventos": [
-    {
-      "fecha": "2026-12-27",
-      "nombre": "The Velvet Candles",
-      "imagen": "eventos/2026-12-27_ The Velvet Candles.jpg",
-      "participacion_rebel": false
-    },
     {
       "fecha": "2027-01-02",
       "nombre": "Los Rebeldes",
