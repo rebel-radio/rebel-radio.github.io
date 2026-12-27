@@ -1,5 +1,5 @@
 {
-  "total": 8,
+  "total": 9,
   "eventos": [
     {
       "fecha": "2027-03-04",
@@ -23,6 +23,12 @@
       "fecha": "2027-05-08",
       "nombre": "Rock around the Atomium",
       "imagen": "eventos-internacionales/2027-05-08_Rock around the Atomium.jpg",
+      "participacion_rebel": false
+    },
+    {
+      "fecha": "2027-05-14",
+      "nombre": "Rockin' Berry",
+      "imagen": "eventos-internacionales/2027-05-14_Rockin' Berry.jpg",
       "participacion_rebel": false
     },
     {
