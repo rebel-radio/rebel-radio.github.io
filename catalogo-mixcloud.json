@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-26T05:15:07",
+  "generado": "2026-12-27T05:15:06",
   "programas": [
     {
       "id": "fifi-express",
@@ -15,7 +15,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/fifi-express-251226/",
           "imagen": "/portadas-programas/0d5cd465d24d7793037a2d8f88ec3f3b.webp",
           "duracion": 1017,
-          "reproducciones": 1,
+          "reproducciones": 4,
           "proveedor": "mixcloud"
         },
         {
@@ -144,7 +144,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/mr-twister-radio-chou-241226/",
           "imagen": "/portadas-programas/41e30d7e1708436d6721600147eae999.webp",
           "duracion": 3296,
-          "reproducciones": 7,
+          "reproducciones": 9,
           "proveedor": "mixcloud"
         },
         {
@@ -273,7 +273,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/esto-s%C3%AD-que-es-rocanrol-241226/",
           "imagen": "/portadas-programas/c92f4574647685e0780af7c2beb584d7.webp",
           "duracion": 2698,
-          "reproducciones": 3,
+          "reproducciones": 4,
           "proveedor": "mixcloud"
         },
         {
@@ -402,7 +402,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/dr-mambusenn-231226/",
           "imagen": "/portadas-programas/b2d4cc1c002caff36a4d2db0e831d7df.webp",
           "duracion": 2541,
-          "reproducciones": 6,
+          "reproducciones": 7,
           "proveedor": "mixcloud"
         },
         {
@@ -531,7 +531,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/el-and%C3%A9n-con-jorge-pascual-221226/",
           "imagen": "/portadas-programas/8ea5204247897750e8a3b8b4673583e3.webp",
           "duracion": 3295,
-          "reproducciones": 23,
+          "reproducciones": 27,
           "proveedor": "mixcloud"
         },
         {
@@ -541,7 +541,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/el-and%C3%A9n-con-jorge-pascual-151226/",
           "imagen": "/portadas-programas/09188eb763c497b6019192e83a884e70.webp",
           "duracion": 3296,
-          "reproducciones": 41,
+          "reproducciones": 43,
           "proveedor": "mixcloud"
         },
         {
@@ -581,7 +581,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/el-and%C3%A9n-con-jorge-pascual-171126/",
           "imagen": "/portadas-programas/6bd106796904749959c648822ede3cbd.webp",
           "duracion": 3289,
-          "reproducciones": 48,
+          "reproducciones": 49,
           "proveedor": "mixcloud"
         },
         {
@@ -660,7 +660,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/skinny-jim-181226/",
           "imagen": "/portadas-programas/c5d6964afb1ca2c9063f1b9d7efac32f.webp",
           "duracion": 3229,
-          "reproducciones": 34,
+          "reproducciones": 35,
           "proveedor": "mixcloud"
         },
         {
@@ -700,7 +700,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/skinny-jim-231026/",
           "imagen": "/portadas-programas/6a3e8ac315cf77da0018395a2479d857.webp",
           "duracion": 3079,
-          "reproducciones": 21,
+          "reproducciones": 22,
           "proveedor": "mixcloud"
         },
         {
@@ -710,7 +710,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/skinny-jim-220526/",
           "imagen": "/portadas-programas/6a6505c266bd6c36252f2ea41774a7cc.webp",
           "duracion": 2716,
-          "reproducciones": 43,
+          "reproducciones": 44,
           "proveedor": "mixcloud"
         },
         {
