@@ -1,14 +1,24 @@
 {
-  "generado": "2026-12-28T19:00:47",
+  "generado": "2026-12-28T19:15:07",
   "programas": [
     {
       "id": "fifi-express",
       "nombre": "Fifi Express",
       "proveedor": "mixcloud",
-      "ultima_emision": "2026-12-25",
+      "ultima_emision": "2026-12-28",
       "activo": true,
       "estado": "activo",
       "episodios": [
+        {
+          "fecha": "2026-12-28",
+          "titulo": "",
+          "nombre_mixcloud": "Fifi Express - 28/12/26",
+          "key": "/Rock_and_Roll_Rebel_Radio/fifi-express-281226/",
+          "imagen": "/portadas-programas/dee586d2cd733b17e20a28f29ba57a42.webp",
+          "duracion": 967,
+          "reproducciones": 0,
+          "proveedor": "mixcloud"
+        },
         {
           "fecha": "2026-12-25",
           "titulo": "",
@@ -2977,6 +2987,16 @@
           "imagen": "/portadas-programas/dea91f9a33112a8603b1b2f166889d54.webp",
           "duracion": 3118,
           "reproducciones": 31,
+          "proveedor": "mixcloud"
+        },
+        {
+          "fecha": "2023-04-18",
+          "titulo": "",
+          "nombre_mixcloud": "EL ANDÉN con Jorge Pascual - 18/04/2023",
+          "key": "/Rock_and_Roll_Rebel_Radio/el-and%C3%A9n-con-jorge-pascual-18042023/",
+          "imagen": "/portadas-programas/6b6cf6cd060877a8e11e62ed2270a1d0.webp",
+          "duracion": 2808,
+          "reproducciones": 25,
           "proveedor": "mixcloud"
         },
         {
