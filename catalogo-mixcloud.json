@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-27T05:15:06",
+  "generado": "2026-12-28T05:15:06",
   "programas": [
     {
       "id": "fifi-express",
@@ -15,7 +15,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/fifi-express-251226/",
           "imagen": "/portadas-programas/0d5cd465d24d7793037a2d8f88ec3f3b.webp",
           "duracion": 1017,
-          "reproducciones": 4,
+          "reproducciones": 5,
           "proveedor": "mixcloud"
         },
         {
@@ -25,7 +25,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/fifi-express-241226/",
           "imagen": "/portadas-programas/3a49e92ff3e4159c7ab63652a9f95ef4.webp",
           "duracion": 1013,
-          "reproducciones": 1,
+          "reproducciones": 2,
           "proveedor": "mixcloud"
         },
         {
@@ -531,7 +531,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/el-and%C3%A9n-con-jorge-pascual-221226/",
           "imagen": "/portadas-programas/8ea5204247897750e8a3b8b4673583e3.webp",
           "duracion": 3295,
-          "reproducciones": 27,
+          "reproducciones": 28,
           "proveedor": "mixcloud"
         },
         {
@@ -571,7 +571,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/el-and%C3%A9n-con-jorge-pascual-241126/",
           "imagen": "/portadas-programas/a5090f42f5d30e9f3d451d93f715a57b.webp",
           "duracion": 3292,
-          "reproducciones": 35,
+          "reproducciones": 36,
           "proveedor": "mixcloud"
         },
         {
@@ -660,7 +660,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/skinny-jim-181226/",
           "imagen": "/portadas-programas/c5d6964afb1ca2c9063f1b9d7efac32f.webp",
           "duracion": 3229,
-          "reproducciones": 35,
+          "reproducciones": 36,
           "proveedor": "mixcloud"
         },
         {
