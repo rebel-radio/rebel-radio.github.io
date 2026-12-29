@@ -1,10 +1,16 @@
 {
-  "total": 31,
+  "total": 32,
   "eventos": [
     {
       "fecha": "2027-01-02",
       "nombre": "Los Rebeldes",
       "imagen": "eventos/2027-01-02_Los Rebeldes.jpg",
+      "participacion_rebel": false
+    },
+    {
+      "fecha": "2027-01-02",
+      "nombre": "Surf and Roll",
+      "imagen": "eventos/2027-01-02_Surf and Roll.jpg",
       "participacion_rebel": false
     },
     {
