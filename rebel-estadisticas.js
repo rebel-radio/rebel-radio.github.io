@@ -72,14 +72,20 @@ function openPanel() {
   panel.setAttribute("aria-label", "Preferencias de estadísticas");
   panel.style.cssText = "position:fixed;left:12px;right:12px;bottom:12px;margin:0 auto;max-width:660px;z-index:2147483640;padding:16px;box-sizing:border-box;background:#171717;color:#fff;border:1px solid #e67e22;border-radius:12px;box-shadow:0 6px 26px #0009;font:15px/1.45 system-ui,sans-serif;text-align:left;";
   const title = document.createElement("strong");
-  title.textContent = "Privacidad y estadísticas";
+  title.textContent = "¡Ayúdanos a mejorar Rebel Radio! 🎸";
   const desc = document.createElement("p");
   desc.style.cssText = "margin:8px 0 12px;color:#fff;";
-  desc.append("Rebel Radio utiliza medición propia y Google Analytics para conocer el uso de la web. Puedes rechazarla y seguir usando la radio sin cambios. ");
+  desc.append("Conocer qué programas y contenidos os gustan más nos ayuda a seguir mejorando nuestra radio. Utilizamos estadísticas propias y Google Analytics. ");
   const info = document.createElement("a");
   info.href = "/privacidad.html"; info.textContent = "Más información";
   info.style.cssText = "color:#ffd19d;text-decoration:underline;";
   desc.append(info);
+  const privacyBadge = document.createElement("div");
+  privacyBadge.textContent = "SIN PUBLICIDAD PERSONALIZADA";
+  privacyBadge.style.cssText = "background:#163b2a;color:#a8f4bc;border:1px solid #318a59;border-radius:6px;padding:8px 10px;margin:0 0 12px;font-weight:800;text-align:center;";
+  const footnote = document.createElement("p");
+  footnote.textContent = "Puedes seguir usando la radio sin aceptar y cambiar tu decisión cuando quieras.";
+  footnote.style.cssText = "font-size:13px;margin:10px 0 0;color:#ddd;";
   const actions = document.createElement("div");
   actions.style.cssText = "display:flex;flex-wrap:wrap;gap:8px;";
   for (const [label, value] of [["Aceptar estadísticas","accept"],["Rechazar estadísticas","reject"]]) {
@@ -88,7 +94,7 @@ function openPanel() {
     b.addEventListener("click", () => choose(value));
     actions.append(b);
   }
-  panel.append(title, desc, actions);
+  panel.append(title, desc, privacyBadge, actions, footnote);
   document.body.append(panel);
 }
 function setupUI() {
@@ -96,7 +102,7 @@ function setupUI() {
   button = document.createElement("button");
   button.type = "button"; button.textContent = "Preferencias de estadísticas";
   button.id = "rr-medicion-preferencias";
-  button.style.cssText = "font:inherit;background:transparent;color:inherit;text-decoration:underline;border:0;padding:8px;cursor:pointer;";
+  button.style.cssText = "font:inherit;background:#262626;color:#ffd19d;border:1px solid #e67e22;border-radius:6px;padding:8px 12px;margin:4px;cursor:pointer;";
   button.addEventListener("click", openPanel);
   const footer = document.querySelector(".rr-legal-links") || document.querySelector("footer") || document.body;
   footer.append(button);

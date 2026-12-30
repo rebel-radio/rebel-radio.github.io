@@ -1,4 +1,4 @@
-const CACHE_NAME = 'rebel-radio-es-20261230-ga4-consent1';
+const CACHE_NAME = 'rebel-radio-es-20261230-ga4-consent2';
 const OFFLINE_PAGE = '/index.html';
 
 self.addEventListener('install', event => {
