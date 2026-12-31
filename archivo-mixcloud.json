@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-31T05:15:06",
+  "generado": "2026-12-31T19:00:49",
   "programas": [
     {
       "id": "fifi-express",
@@ -16,7 +16,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/fifi-express-301226/",
           "imagen": "/portadas-programas/d185d830315aa4f4fbb3784ddf008257.webp",
           "duracion": 979,
-          "reproducciones": 3,
+          "reproducciones": 5,
           "proveedor": "mixcloud"
         },
         {
@@ -26,7 +26,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/fifi-express-291226/",
           "imagen": "/portadas-programas/170e7298b1fd4b1ed996e5441954ab56.webp",
           "duracion": 986,
-          "reproducciones": 3,
+          "reproducciones": 4,
           "proveedor": "mixcloud"
         },
         {
@@ -36,7 +36,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/fifi-express-281226/",
           "imagen": "/portadas-programas/dee586d2cd733b17e20a28f29ba57a42.webp",
           "duracion": 967,
-          "reproducciones": 2,
+          "reproducciones": 3,
           "proveedor": "mixcloud"
         },
         {
@@ -46,7 +46,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/fifi-express-251226/",
           "imagen": "/portadas-programas/0d5cd465d24d7793037a2d8f88ec3f3b.webp",
           "duracion": 1017,
-          "reproducciones": 7,
+          "reproducciones": 8,
           "proveedor": "mixcloud"
         },
         {
@@ -456,7 +456,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/fifi-express-161026/",
           "imagen": "/portadas-programas/571508d4d877f6d353f7eec7d06a26cd.webp",
           "duracion": 903,
-          "reproducciones": 12,
+          "reproducciones": 13,
           "proveedor": "mixcloud"
         }
       ]
@@ -476,7 +476,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/flucho-wop-281226/",
           "imagen": "/portadas-programas/0d89f0971e9667f4ea2f441a967fc061.webp",
           "duracion": 2726,
-          "reproducciones": 7,
+          "reproducciones": 8,
           "proveedor": "mixcloud"
         },
         {
@@ -2826,7 +2826,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/el-and%C3%A9n-con-jorge-pascual-221226/",
           "imagen": "/portadas-programas/8ea5204247897750e8a3b8b4673583e3.webp",
           "duracion": 3295,
-          "reproducciones": 34,
+          "reproducciones": 35,
           "proveedor": "mixcloud"
         },
         {
@@ -2836,7 +2836,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/el-and%C3%A9n-con-jorge-pascual-151226/",
           "imagen": "/portadas-programas/09188eb763c497b6019192e83a884e70.webp",
           "duracion": 3296,
-          "reproducciones": 43,
+          "reproducciones": 44,
           "proveedor": "mixcloud"
         },
         {
@@ -2966,7 +2966,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/el-and%C3%A9n-con-jorge-pascual-090626/",
           "imagen": "/portadas-programas/b80a2e24c4edbb33571e2db4abbd4a76.webp",
           "duracion": 7195,
-          "reproducciones": 115,
+          "reproducciones": 116,
           "proveedor": "mixcloud"
         },
         {
@@ -3546,7 +3546,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/el-and%C3%A9n-con-jorge-pascual-040624/",
           "imagen": "/portadas-programas/c458437165551573c9b37af51fbe1f8c.webp",
           "duracion": 3244,
-          "reproducciones": 34,
+          "reproducciones": 35,
           "proveedor": "mixcloud"
         },
         {
