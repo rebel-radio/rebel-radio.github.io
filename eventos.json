@@ -1,5 +1,5 @@
 {
-  "total": 32,
+  "total": 33,
   "eventos": [
     {
       "fecha": "2027-01-02",
@@ -47,6 +47,12 @@
       "fecha": "2027-01-16",
       "nombre": "Fever y Howlin´",
       "imagen": "eventos/2027-01-16_Fever y Howlin´.jpg",
+      "participacion_rebel": false
+    },
+    {
+      "fecha": "2027-01-16",
+      "nombre": "Rockin´ Swarm",
+      "imagen": "eventos/2027-01-16_Rockin´ Swarm.jpeg",
       "participacion_rebel": false
     },
     {
