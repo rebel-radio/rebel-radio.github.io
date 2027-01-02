@@ -1,5 +1,5 @@
 {
-  "total": 33,
+  "total": 34,
   "eventos": [
     {
       "fecha": "2027-01-02",
@@ -119,6 +119,12 @@
       "fecha": "2027-03-20",
       "nombre": "Local crazy rockers",
       "imagen": "eventos/2027-03-20_Local crazy rockers.jpg",
+      "participacion_rebel": false
+    },
+    {
+      "fecha": "2027-03-20",
+      "nombre": "Los Rebeldes",
+      "imagen": "eventos/2027-03-20_Los Rebeldes.jpg",
       "participacion_rebel": false
     },
     {
