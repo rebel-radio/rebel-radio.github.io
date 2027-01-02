@@ -1,5 +1,5 @@
 {
-  "generado": "2027-01-01T19:15:14",
+  "generado": "2027-01-02T05:15:07",
   "programas": [
     {
       "id": "fifi-express",
@@ -16,7 +16,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/fifi-express-010127/",
           "imagen": "/portadas-programas/18fafe16272228593596a0e407cad555.webp",
           "duracion": 951,
-          "reproducciones": 1,
+          "reproducciones": 2,
           "proveedor": "mixcloud"
         },
         {
@@ -1456,7 +1456,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/mr-twister-radio-chou-241226/",
           "imagen": "/portadas-programas/41e30d7e1708436d6721600147eae999.webp",
           "duracion": 3296,
-          "reproducciones": 12,
+          "reproducciones": 13,
           "proveedor": "mixcloud"
         },
         {
@@ -3566,7 +3566,7 @@
           "key": "/Rock_and_Roll_Rebel_Radio/el-and%C3%A9n-con-jorge-pascual-110624/",
           "imagen": "/portadas-programas/32d313741e5e53b466336c222046da6e.webp",
           "duracion": 3197,
-          "reproducciones": 38,
+          "reproducciones": 39,
           "proveedor": "mixcloud"
         },
         {
